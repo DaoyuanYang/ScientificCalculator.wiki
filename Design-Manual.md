@@ -9,7 +9,7 @@ Firstly, note that the app consists of three activities:
 
 ## Welcome Activity
 
-![welcomeactivity](uploads/a14caad5965001ee28b3d71373a93fca/welcomeactivity.PNG)
+![welcomeactivity](https://github.com/DaoyuanYang/ScientificCalculator/blob/master/welcomeactivity.png)
 
 The Welcome activity is shown when the user starts the app.
 The purpose of the activity is to welcome the user to the app before they use the main calculator activity. 
@@ -23,7 +23,7 @@ A space-themed image was included as part of the background to make the activity
 
 ## Calculator Activity
 
-![calculatorActivity](uploads/0cfbbb49341ce9952d8278b10ad14fb0/calculatorActivity.PNG)
+![calculatorActivity](https://github.com/DaoyuanYang/ScientificCalculator/blob/master/calculatorActivity.png)
 
 The Calculator activity is shown once the user clicks "Go to Calculator Activity".
 The activity is where users will spend the vast majority of their time.
@@ -71,7 +71,7 @@ The buttons included in the calculator activity are as follows:
 
 **Editing and Using User-Defined Functions**
 
-![editfunction](uploads/84ed559eec4fd605ea95df43eb14b241/editfunction.PNG)
+![editfunction](https://github.com/DaoyuanYang/ScientificCalculator/blob/master/editfunction.png)
 
 Functions are defined by first clicking `EDIT_F` button, which shows a dialog where users can pick one of six functions (f0 to f5) to edit. Clicking one of the functions will change the calculator to 'edit mode' where text above the expression input will change to 'Editing f$:' to remind the user they are in edit-mode. Entering edit mode will keep the previous mathematical expression unless it contains a user-defined function or `ANS`, as these cannot be used in user-defined functions Functions are inputted with the same scientific keyboard as before, but with four new buttons that appear in edit mode: `x`, `y`, `z`, and `SAVE_F`.
 
@@ -93,7 +93,7 @@ Attempting to evaluate an expression will sometimes return one of the following 
 
 • -Infinity (for example, negative result was too great for calculator e.g. -(8^999999)).
 
-![UserGuide](uploads/ca48d27b7c910244e7bd5a9c37e73ed2/UserGuide.PNG)
+![UserGuide](https://github.com/DaoyuanYang/ScientificCalculator/blob/master/UserGuide.png)
 The User Guide activity is shown when the user clicks the `HELP` button in the Calculator activity.
 This activity gives basic information on how to use the app. This Wiki page remains as the main user manual, however. 
 The page includes a button to return to the Calculator activity.
